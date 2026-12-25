@@ -1,9 +1,10 @@
 <p align="center">
-  <img width="2189" height="431" alt="1000626730" src="https://github.com/user-attachments/assets/064be986-2afa-4455-9ed4-cbbc2955ad42" />
+  <img width="300" height="8" alt="1000651271" src="https://github.com/user-attachments/assets/9dbdfb7b-6bb0-4584-83c5-bb15cbc5019b" />
+
  
 </p>­­   ­­   ­­                  ­­                
 
- ­­            ­­                     ­­          ![Github Views](https://views.igorkowalczyk.dev/api/badge/sormas?label=medicines&color=FFFEDD&style=classic)
+ ­­            ­­                     ­­          ![Github Views](https://views.igorkowalczyk.dev/api/badge/sormas?label=screams&color=4b0000&style=classic)
  　　         　　
 
 
@@ -21,5 +22,6 @@
 </p>
 
 <p align="center">
-  <img width="2578" height="377" alt="1000626731" src="https://github.com/user-attachments/assets/20cb7fba-8353-477b-a802-63750400130c" />
+  <img width="300" height="8" alt="1000651271" src="https://github.com/user-attachments/assets/bd3a3600-7297-4e09-8a68-f42d53ed01d3" />
+
 </p>
