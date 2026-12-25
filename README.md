@@ -10,7 +10,9 @@
 
 
  <p align="center">
-  <img width="486" height="450" alt="1000627406" src="https://github.com/user-attachments/assets/750b80ac-8728-4992-b727-a7960a878663" /> 
+  <img width="362" height="498" alt="1000651273" src="https://github.com/user-attachments/assets/0ec399e8-5382-4af5-922c-38160572e7c6" />
+
+
 </p>
 
   　<p align="center">
