@@ -10,7 +10,8 @@
 
 
  <p align="center">
-  <img width="362" height="498" alt="1000651273" src="https://github.com/user-attachments/assets/0ec399e8-5382-4af5-922c-38160572e7c6" />
+  <img width="498" height="427" alt="1000651294" src="https://github.com/user-attachments/assets/77c36880-01fd-4622-8b2e-5f3aec56173c" />
+
 
 
 </p>
@@ -20,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cadetsoren.straw.page">strawpage</a>
+  <a href="https://sdamos.straw.page">strawpage</a>
 </p>
 
 <p align="center">
