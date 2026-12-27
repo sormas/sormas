@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sdamos.straw.page">strawpage</a>
+  <a href="https://sormas.straw.page">strawpage</a>
 </p>
 
 <p align="center">
