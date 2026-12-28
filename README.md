@@ -11,7 +11,7 @@
 
 
  <p align="center">
-<img width="600" height="338" alt="1000652888" src="https://github.com/user-attachments/assets/2211a56f-c15e-4456-94cc-0a8f9b629b13" />
+<img width="654" height="368" alt="1000652893" src="https://github.com/user-attachments/assets/fa71862c-2803-4e75-b90a-c5e6f0f8fd2e" />
 </p>
 
   　<p align="center">
