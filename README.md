@@ -17,7 +17,7 @@
   　<p align="center">
   <a href="https://immutableboy.atabook.org"><img width="40" height="30" alt="1000652889" src="https://github.com/user-attachments/assets/826bb888-5216-4cc7-a33f-7d8156a9f469" />
 </a>
-<a href="https://sormas.straw.page"><img width="40" height="30" alt="1000652890" src="https://github.com/user-attachments/assets/40154c9b-d9c1-47b1-a9df-2db8901073c5" />
+<a href="https://immutableboy.straw.page"><img width="40" height="30" alt="1000652890" src="https://github.com/user-attachments/assets/40154c9b-d9c1-47b1-a9df-2db8901073c5" />
 </a>
 </p>
 
