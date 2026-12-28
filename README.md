@@ -1,30 +1,23 @@
 <p align="center">
-  <img width="300" height="8" alt="1000651271" src="https://github.com/user-attachments/assets/9dbdfb7b-6bb0-4584-83c5-bb15cbc5019b" />
+  <img width="1600" height="592" alt="1000652883" src="https://github.com/user-attachments/assets/5abd1f14-adc8-4b8f-bb26-3504a0403fcf" />
+
 
  
 </p>­­   ­­   ­­                  ­­                
 
- ­­            ­­                     ­­          ![Github Views](https://views.igorkowalczyk.dev/api/badge/sormas?label=screams&color=4b0000&style=classic)
+ ­­            ­­                     ­­          ![Github Views](https://views.igorkowalczyk.dev/api/badge/sormas?label=battles&color=4b0000&style=classic)
  　　         　　
 
 
 
  <p align="center">
-  <img width="498" height="427" alt="1000651294" src="https://github.com/user-attachments/assets/77c36880-01fd-4622-8b2e-5f3aec56173c" />
-
-
 
 </p>
 
   　<p align="center">
-  <a href="https://immutableboy.atabook.org">Atabook</a>
+  <a href="https://immutableboy.atabook.org"><img width="40" height="30" alt="1000652889" src="https://github.com/user-attachments/assets/826bb888-5216-4cc7-a33f-7d8156a9f469" />
+</a>
+<a href="https://sormas.straw.page"><img width="40" height="30" alt="1000652890" src="https://github.com/user-attachments/assets/40154c9b-d9c1-47b1-a9df-2db8901073c5" />
+</a>
 </p>
 
-<p align="center">
-  <a href="https://sormas.straw.page">strawpage</a>
-</p>
-
-<p align="center">
-  <img width="300" height="8" alt="1000651271" src="https://github.com/user-attachments/assets/bd3a3600-7297-4e09-8a68-f42d53ed01d3" />
-
-</p>
