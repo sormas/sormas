@@ -14,8 +14,5 @@
 <img width="654" height="368" alt="1000652893" src="https://github.com/user-attachments/assets/fa71862c-2803-4e75-b90a-c5e6f0f8fd2e" />
 </p>
 
-  　<p align="center">
-  <a href="https://immutableboy.atabook.org"><img width="40" height="30" alt="1000652889" src="https://github.com/user-attachments/assets/826bb888-5216-4cc7-a33f-7d8156a9f469" />
-</a>
-</p>
-
+  　
+   
